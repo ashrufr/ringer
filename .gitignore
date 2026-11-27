@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+*/build/
+captures/
+
+# Android Studio
+*.iml
+.idea/
+*.hprof
+
+# Local config
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local JDK / tooling
+.tools/
+.gradle/
+
+# Keystores
+*.jks
+*.keystore
